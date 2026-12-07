@@ -1,297 +1,158 @@
-<link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=12,15&text=Life%20Experimentalist&section=header&reversal=false&textBg=false&animation=fadeIn&fontAlignY=60&desc=Where%20Ideas%20Meet%20Innovation&descAlignY=85&descSize=20"/>
-</p>
-
-<h1 align="center">🧪 Welcome to Life Experimentalist 🚀</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=a855f7&center=true&vCenter=true&width=600&lines=Experimenting+with+Code+%26+Life;Building+Tomorrow's+Solutions+Today;Where+Innovation+Meets+Implementation" alt="Typing SVG" />
+<a href="https://life-experimentalist.github.io/"><img src="https://raw.githubusercontent.com/VKrishna04/VKrishna04/main/assets/hero-org.svg" width="100%" alt="Life Experimentalist: open source experiments that grew into tools you can run"/></a>
 </p>
 
 <p align="center">
-  <img src="https://counter.vkrishna04.me/api/views/Life-Experimentalist/badge?color=a855f7&inc=true" alt="Organization Views"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Try+it%2C+break+it%2C+fix+it%2C+ship+it;Local-first+and+self-hostable+tools;Built+in+the+open+since+2025" alt="Try it, break it, fix it, ship it, Local-first and self-hostable tools, Built in the open since 2025"/>
 </p>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Founded-2025-green?style=for-the-badge" alt="Founded Badge"/>
-  <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge" alt="Status Badge"/>
-</div>
-
----
-
-## 🎯 Our Mission
-
-> *"Every experiment teaches us something new. Every line of code brings us closer to innovation."*
-
-**Life Experimentalist** is a central hub for projects that bridge the gap between experimental concepts and real-world software solutions. We believe in learning through execution, building through iterative releases, and growing through collaboration.
-
----
-
-<h2 align="center">🌐 Connect with the Founder</h2>
 
 <p align="center">
-  <a href="https://linkedin.com/in/vkrishna04">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:me@vkrishna04.me">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/VKrishna04">
-    <img src="https://img.shields.io/badge/Founder_GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://vkrishna04.me">
-    <img src="https://img.shields.io/badge/Portfolio_Website-a855f7?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"/>
-  </a>
+<a href="https://life-experimentalist.github.io/"><img src="https://img.shields.io/badge/Org_site-life--experimentalist.github.io-0891b2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Organization site"/></a>
+<a href="https://vkrishna04.me"><img src="https://img.shields.io/badge/Founder-vkrishna04.me-a855f7?style=for-the-badge&logo=safari&logoColor=white" alt="Founder portfolio"/></a>
+<img src="https://counter.vkrishna04.me/api/views/Life-Experimentalist/badge?color=a855f7&inc=true" alt="Organization views" height="28"/>
 </p>
 
----
+Life Experimentalist is where [Krishna GSVV](https://github.com/VKrishna04) publishes projects: a Rust disk cleaner, browser extensions, a self-hosted LLM gateway, AI bias auditing, a Raspberry Pi dashcam and more. Each starts as an experiment, and the ones that prove useful get a website, docs and releases.
 
-<h2 align="center">🚀 Featured Organization Projects</h2>
+<h2 align="center">🚀 Featured</h2>
 
-<table width="100%">
-  <tr>
+<table>
+<tr>
 <td width="50%" valign="top">
-      <h3>💻 CodeLedger</h3>
-      <p><em>LeetCode DSA Auto-Commit Browser Extension.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square" />
-        <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/Code-Ledger/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Manifest V3 browser extension that intercepts accepted DSA solutions, runs inline AI code review, and commits them to user's GitHub, auto-generating a live Pages dashboard.</p>
-      <a href="https://github.com/Life-Experimentalist/Code-Ledger">🔗 View Repository</a>
-    </td>
+<a href="https://devprune.vkrishna04.me"><img src="https://raw.githubusercontent.com/Life-Experimentalist/dev-prune/HEAD/assets/github-readme-banner.png" width="100%" alt="dev-prune"/></a>
+<h3><a href="https://github.com/Life-Experimentalist/dev-prune">dev-prune</a></h3>
+<p>Rust CLI that reclaims disk space from idle Git repositories. It deletes node_modules, .venv, target and vendor only after the project's own package manager proves a lockfile can rebuild them.</p>
+<p><img src="https://img.shields.io/github/stars/Life-Experimentalist/dev-prune?style=flat-square&color=a855f7&logo=github" alt="Stars"/> <img src="https://img.shields.io/badge/Rust-1e1b4b?style=flat-square" alt="Rust"/> <img src="https://img.shields.io/badge/CLI-1e1b4b?style=flat-square" alt="CLI"/></p>
+<p><a href="https://github.com/Life-Experimentalist/dev-prune">Code</a> · <a href="https://devprune.vkrishna04.me">Website</a></p>
+</td>
 <td width="50%" valign="top">
-      <h3>🚪 CogniGate</h3>
-      <p><em>Self-hosted, multi-tenant LLM gateway.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square" />
-        <img src="https://img.shields.io/badge/OpenAI_Compatible_API-412991?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/CogniGate/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Go gateway where clients use one key and the standard OpenAI API while provider credentials never leave your deployment. Live at cognigate.vkrishna04.me.</p>
-      <a href="https://github.com/Life-Experimentalist/CogniGate">🔗 View Repository</a>
-    </td>
-  </tr>
-  <tr>
+<a href="https://codeledger.vkrishna04.me"><img src="https://codeledger.vkrishna04.me/assets/og-image.png" width="100%" alt="Code-Ledger"/></a>
+<h3><a href="https://github.com/Life-Experimentalist/Code-Ledger">Code-Ledger</a></h3>
+<p>Browser extension that commits every accepted LeetCode, GeeksforGeeks, Codeforces, NeetCode and takeuforward solution to your own GitHub repo, with AI review and a live dashboard.</p>
+<p><img src="https://img.shields.io/github/stars/Life-Experimentalist/Code-Ledger?style=flat-square&color=a855f7&logo=github" alt="Stars"/> <img src="https://img.shields.io/badge/JavaScript-1e1b4b?style=flat-square" alt="JavaScript"/> <img src="https://img.shields.io/badge/Manifest%20V3-1e1b4b?style=flat-square" alt="Manifest V3"/></p>
+<p><a href="https://github.com/Life-Experimentalist/Code-Ledger">Code</a> · <a href="https://codeledger.vkrishna04.me">Website</a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-      <h3>🧠 EquiLens</h3>
-      <p><em>LLM Bias Auditing & Evaluation System.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/Ollama-black?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/EquiLens/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Multi-metric bias detection CLI for local LLMs via Ollama, generating structured fairness audit data, statistics, and graphs (published on Zenodo).</p>
-      <a href="https://github.com/Life-Experimentalist/EquiLens">🔗 View Repository</a>
-    </td>
+<a href="https://cognigate.vkrishna04.me"><img src="https://raw.githubusercontent.com/VKrishna04/VKrishna04/main/assets/cover-cognigate.svg" width="100%" alt="CogniGate"/></a>
+<h3><a href="https://github.com/Life-Experimentalist/CogniGate">CogniGate</a></h3>
+<p>Go gateway: clients use one key and the standard OpenAI API, and your provider credentials never leave your deployment.</p>
+<p><img src="https://img.shields.io/github/stars/Life-Experimentalist/CogniGate?style=flat-square&color=a855f7&logo=github" alt="Stars"/> <img src="https://img.shields.io/badge/Go-1e1b4b?style=flat-square" alt="Go"/> <img src="https://img.shields.io/badge/Self--hosted-1e1b4b?style=flat-square" alt="Self-hosted"/></p>
+<p><a href="https://github.com/Life-Experimentalist/CogniGate">Code</a> · <a href="https://cognigate.vkrishna04.me">Website</a></p>
+</td>
 <td width="50%" valign="top">
-      <h3>🧹 dev-prune</h3>
-      <p><em>Reclaim disk space from idle Git repositories.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square" />
-        <img src="https://img.shields.io/badge/CLI-4EAA25?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/dev-prune/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Rust CLI that deletes node_modules, .venv, target, and vendor from idle repos only after the project's own package manager proves a lockfile can rebuild them. On the org's Homebrew tap and Scoop bucket.</p>
-      <a href="https://github.com/Life-Experimentalist/dev-prune">🔗 View Repository</a>
-    </td>
-  </tr>
-  <tr>
+<a href="https://ranobe.vkrishna04.me"><img src="https://raw.githubusercontent.com/VKrishna04/VKrishna04/main/assets/cover-ranobegemini.svg" width="100%" alt="RanobeGemini"/></a>
+<h3><a href="https://github.com/Life-Experimentalist/RanobeGemini">RanobeGemini</a></h3>
+<p>Enhances and translates web novels on ranobes.top, FanFiction.net, AO3 and ScribbleHub using Gemini, any OpenAI-compatible endpoint or local Ollama.</p>
+<p><img src="https://img.shields.io/github/stars/Life-Experimentalist/RanobeGemini?style=flat-square&color=a855f7&logo=github" alt="Stars"/> <img src="https://img.shields.io/badge/JavaScript-1e1b4b?style=flat-square" alt="JavaScript"/> <img src="https://img.shields.io/badge/Firefox%20and%20Edge-1e1b4b?style=flat-square" alt="Firefox and Edge"/></p>
+<p><a href="https://github.com/Life-Experimentalist/RanobeGemini">Code</a> · <a href="https://ranobe.vkrishna04.me">Website</a> · <a href="https://addons.mozilla.org/en-US/firefox/addon/ranobegemini/">Firefox</a> · <a href="https://microsoftedge.microsoft.com/addons/detail/ranobe-gemini/agbhdkiciomjlifhlfbjanpnhhokaimn">Edge</a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-      <h3>📚 RanobeGemini</h3>
-      <p><em>AI reading companion for web novels and fanfiction, published on Firefox Add-ons and Edge Add-ons.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/Firefox_Add--on-orange?style=flat-square" />
-        <img src="https://img.shields.io/badge/Gemini_AI-purple?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/RanobeGemini/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Published Firefox extension that translates and enhances web novels on ranobes.top, FanFiction.net, AO3 and ScribbleHub, with a bring-your-own-provider design (Gemini, any OpenAI-compatible endpoint, or local Ollama) and a shelf-aware reading library.</p>
-      <a href="https://github.com/Life-Experimentalist/RanobeGemini">🔗 View Repository</a> • <a href="https://addons.mozilla.org/en-US/firefox/addon/ranobegemini/">🦊 Firefox Add-ons</a> • <a href="https://microsoftedge.microsoft.com/addons/detail/ranobe-gemini/agbhdkiciomjlifhlfbjanpnhhokaimn">🌐 Edge Add-ons</a>
-    </td>
+<a href="https://bharatmap.vkrishna04.me"><img src="https://bharatmap.vkrishna04.me/og.png" width="100%" alt="bharatmap"/></a>
+<h3><a href="https://github.com/Life-Experimentalist/bharatmap">bharatmap</a></h3>
+<p>Correct India borders for web maps (Kashmir, Ladakh and Arunachal Pradesh per the Survey of India) for MapLibre, Leaflet, OpenLayers and deck.gl.</p>
+<p><img src="https://img.shields.io/badge/JavaScript-1e1b4b?style=flat-square" alt="JavaScript"/> <img src="https://img.shields.io/badge/npm-1e1b4b?style=flat-square" alt="npm"/></p>
+<p><a href="https://github.com/Life-Experimentalist/bharatmap">Code</a> · <a href="https://bharatmap.vkrishna04.me">Website</a></p>
+</td>
 <td width="50%" valign="top">
-      <h3>⚡ ViewFlare</h3>
-      <p><em>Serverless view counters: one POST to count, one image URL for the badge.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/ViewFlare/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Serverless view counter on Cloudflare Workers and D1: one POST increments, one image URL renders a configurable SVG badge, with optional unique-visitor analytics and CI-checked endpoints. Live at counter.vkrishna04.me, powering every view badge on this page.</p>
-      <a href="https://github.com/Life-Experimentalist/ViewFlare">🔗 View Repository</a>
-    </td>
-  </tr>
-  <tr>
+<a href="https://0mb.vkrishna04.me"><img src="https://raw.githubusercontent.com/VKrishna04/VKrishna04/main/assets/cover-zeromb.svg" width="100%" alt="ZeroMB"/></a>
+<h3><a href="https://github.com/Life-Experimentalist/ZeroMB">ZeroMB</a></h3>
+<p>Android app that recharges a mobile data pack when you have no data left, using UPI 123PAY.</p>
+<p><img src="https://img.shields.io/github/stars/Life-Experimentalist/ZeroMB?style=flat-square&color=a855f7&logo=github" alt="Stars"/> <img src="https://img.shields.io/badge/TypeScript-1e1b4b?style=flat-square" alt="TypeScript"/> <img src="https://img.shields.io/badge/Android-1e1b4b?style=flat-square" alt="Android"/></p>
+<p><a href="https://github.com/Life-Experimentalist/ZeroMB">Code</a> · <a href="https://0mb.vkrishna04.me">Website</a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-      <h3>⏳ Chronos-Ledger</h3>
-      <p><em>Multi-dimensional timetable engine for campus scheduling and beyond.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square" />
-        <img src="https://img.shields.io/badge/FastAPI-005571?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/chronos-ledger/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Dockerized, offline-first timetabling and geofenced attendance system with 3D GPS checks, reverse RSVP scheduling, and real-time WebSockets. Campus-first, generalizing to any domain that needs an efficiently queryable, sliceable timetable.</p>
-      <a href="https://github.com/Life-Experimentalist/chronos-ledger">🔗 View Repository</a>
-    </td>
+<a href="https://equilens.vkrishna04.me"><img src="https://raw.githubusercontent.com/VKrishna04/VKrishna04/main/assets/cover-equilens.svg" width="100%" alt="EquiLens"/></a>
+<h3><a href="https://github.com/Life-Experimentalist/EquiLens">EquiLens</a></h3>
+<p>Interactive CLI that generates test corpora, audits local models for bias across several metrics and charts the results.</p>
+<p><img src="https://img.shields.io/github/stars/Life-Experimentalist/EquiLens?style=flat-square&color=a855f7&logo=github" alt="Stars"/> <img src="https://img.shields.io/badge/Python-1e1b4b?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/Ollama-1e1b4b?style=flat-square" alt="Ollama"/></p>
+<p><a href="https://github.com/Life-Experimentalist/EquiLens">Code</a> · <a href="https://equilens.vkrishna04.me">Website</a></p>
+</td>
 <td width="50%" valign="top">
-      <h3>🪪 LoginLens</h3>
-      <p><em>Which account, OAuth provider, and MFA method you used on every site.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/Manifest_V3-orange?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/LoginLens/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Local-first browser extension built with Plasmo and React. No passwords stored, no account, no backend, no telemetry; login history stays in IndexedDB on your device.</p>
-      <a href="https://github.com/Life-Experimentalist/LoginLens">🔗 View Repository</a>
-    </td>
-  </tr>
+<a href="https://chronos.vkrishna04.me"><img src="https://raw.githubusercontent.com/VKrishna04/VKrishna04/main/assets/cover-chronos.svg" width="100%" alt="Chronos-Ledger"/></a>
+<h3><a href="https://github.com/Life-Experimentalist/Chronos-Ledger">Chronos-Ledger</a></h3>
+<p>FastAPI, Next.js, PostgreSQL and Redis. Geofenced attendance, a real-time WebSocket hub, bulk CSV timetable import and one-command Docker setup.</p>
+<p><img src="https://img.shields.io/github/stars/Life-Experimentalist/Chronos-Ledger?style=flat-square&color=a855f7&logo=github" alt="Stars"/> <img src="https://img.shields.io/badge/FastAPI-1e1b4b?style=flat-square" alt="FastAPI"/> <img src="https://img.shields.io/badge/Next.js-1e1b4b?style=flat-square" alt="Next.js"/></p>
+<p><a href="https://github.com/Life-Experimentalist/Chronos-Ledger">Code</a> · <a href="https://chronos.vkrishna04.me">Website</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vectra180.vkrishna04.me"><img src="https://vectra180.vkrishna04.me/og.png" width="100%" alt="Vectra-180"/></a>
+<h3><a href="https://github.com/Life-Experimentalist/Vectra-180">Vectra-180</a></h3>
+<p>Dual-fisheye dashcam for the Raspberry Pi Compute Module 5 that keeps recording through camera brownouts and computes stereo depth on demand.</p>
+<p><img src="https://img.shields.io/badge/Python-1e1b4b?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/Raspberry%20Pi-1e1b4b?style=flat-square" alt="Raspberry Pi"/></p>
+<p><a href="https://github.com/Life-Experimentalist/Vectra-180">Code</a> · <a href="https://vectra180.vkrishna04.me">Website</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://loginlens.vkrishna04.me"><img src="https://raw.githubusercontent.com/VKrishna04/VKrishna04/main/assets/cover-loginlens.svg" width="100%" alt="LoginLens"/></a>
+<h3><a href="https://github.com/Life-Experimentalist/LoginLens">LoginLens</a></h3>
+<p>Local-first extension that remembers which account, OAuth provider and MFA method you used. No passwords stored; history stays on your device.</p>
+<p><img src="https://img.shields.io/badge/TypeScript-1e1b4b?style=flat-square" alt="TypeScript"/> <img src="https://img.shields.io/badge/Manifest%20V3-1e1b4b?style=flat-square" alt="Manifest V3"/></p>
+<p><a href="https://github.com/Life-Experimentalist/LoginLens">Code</a> · <a href="https://loginlens.vkrishna04.me">Website</a></p>
+</td>
+</tr>
 </table>
 
-<details>
-<summary><strong>More organization projects</strong></summary>
+<h2 align="center">📦 Install dev-prune</h2>
 
-<table width="100%">
-  <tr>
-<td width="50%" valign="top">
-      <h3>🏥 PulseWard-HMS</h3>
-      <p><em>Hospital management platform.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/License-Proprietary-red?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/PulseWard-HMS/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Proprietary, closed-source project in a private repository. Project overview available on the founder's portfolio.</p>
-      <a href="https://vkrishna04.me/projects/pulseward-hms">🔗 Project Overview</a>
-    </td>
-<td width="50%" valign="top">
-      <h3>📝 cspell-sync</h3>
-      <p><em>VS Code dictionary synchronizer.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/VS_Code_Extension-navy?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/cspell-sync/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>VS Code Marketplace extension enabling dictionary synchronization to keep spelling rules consistent across workspaces (2K+ installs).</p>
-      <a href="https://github.com/Life-Experimentalist/cspell-sync">🔗 View Repository</a>
-    </td>
-  </tr>
-  <tr>
-<td width="50%" valign="top">
-      <h3>🤟 SignLanguageDetector</h3>
-      <p><em>Real-time sign language detection with in-browser inference.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/MediaPipe-cyan?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/SignLanguageDetector/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Webcam frames run through MediaPipe landmarks into a RandomForest classifier, with a training CLI, model analytics, a REST API, and in-browser inference. Live at sign.vkrishna04.me.</p>
-      <a href="https://github.com/Life-Experimentalist/SignLanguageDetector">🔗 View Repository</a>
-    </td>
-<td width="50%" valign="top">
-      <h3>💾 Save-Sync</h3>
-      <p><em>Save points for code, for when git is overkill.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/VS_Code_Extension-navy?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/Save-Sync/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>VS Code extension bringing game-style save points to code: snapshot the workspace, roll back from a timeline, and keep files added since the save point thanks to overlay restore. Save points are plain JSON under .vscode, no cloud required.</p>
-      <a href="https://github.com/Life-Experimentalist/Save-Sync">🔗 View Repository</a> • <a href="https://marketplace.visualstudio.com/items?itemName=VKrishna04.global-save-state">🧩 VS Code Marketplace</a>
-    </td>
-  </tr>
-  <tr>
-<td width="50%" valign="top">
-      <h3>🐝 HiveXplore</h3>
-      <p><em>Simplified Web3 Hive Social Media Portal.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/Flask-grey?style=flat-square" />
-        <img src="https://img.shields.io/badge/Hive_Web3-red?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/HiveXplore/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Onboarding decentralized social media web application designed to welcome newcomers without technical complexity (IIT Delhi CodeHive Runner-up).</p>
-      <a href="https://github.com/Life-Experimentalist/HiveXplore">🔗 View Repository</a>
-    </td>
-<td width="50%" valign="top">
-      <h3>😊 Facial-Emotion-Detector</h3>
-      <p><em>Real-Time Facial Landmark & Emotion Classifier.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/MediaPipe-cyan?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/Facial-Emotion-Detector/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Extracts facial landmarks and classifies emotions in real-time using MediaPipe and machine learning (Tredence InfinityAI runner-up).</p>
-      <a href="https://github.com/Life-Experimentalist/Facial-Emotion-Detector">🔗 View Repository</a>
-    </td>
-  </tr>
-  <tr>
-<td width="50%" valign="top">
-      <h3>🧰 portfolio-creator</h3>
-      <p><em>Fill in a form, get a portfolio.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/React-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/JSON_Schema-black?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/portfolio-creator/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Guided form that generates a settings file for the same JSON-driven template powering vkrishna04.me, validating every field against the portfolio's own JSON Schema. Download the file, or let a scoped token create the repo and enable Pages for you.</p>
-      <a href="https://github.com/Life-Experimentalist/portfolio-creator">🔗 View Repository</a> • <a href="https://life-experimentalist.github.io/portfolio-creator/">🌐 Website</a>
-    </td>
-<td width="50%" valign="top">
-      <h3>🎥 Vectra-180</h3>
-      <p><em>A dual-fisheye dashcam for the Pi Compute Module 5.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/Raspberry_Pi_CM5-red?style=flat-square" />
-        <img src="https://counter.vkrishna04.me/api/views/Vectra-180/badge?color=a855f7" alt="Views"/>
-      </p>
-      <p>Headless systemd dashcam where recording is the one non-optional duty: preview, depth and the web UI stay off the capture thread, camera brownouts don't stop it, and the SD card never fills. Computes stereoscopic depth on demand from the dual fisheyes.</p>
-      <a href="https://github.com/Life-Experimentalist/Vectra-180">🔗 View Repository</a> • <a href="https://life-experimentalist.github.io/Vectra-180/">🌐 Docs</a>
-    </td>
-  </tr>
+```bash
+brew tap Life-Experimentalist/tap && brew install dev-prune
+```
+
+```powershell
+scoop bucket add life-experimentalist https://github.com/Life-Experimentalist/scoop-bucket
+scoop install dev-prune
+```
+
+<p align="center">
+<a href="https://devprune.vkrishna04.me"><img src="https://raw.githubusercontent.com/Life-Experimentalist/dev-prune/HEAD/assets/demo.gif" width="80%" alt="dev-prune terminal demo"/></a>
+</p>
+
+<h2 align="center">🗂️ Everything else</h2>
+
+<table>
+<tr><th align="left">Project</th><th align="left">What it does</th><th align="left">Link</th></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/cspell-sync"><b>cspell-sync</b></a></td><td>VS Code extension that syncs project spelling dictionaries with your global settings</td><td><a href="https://marketplace.visualstudio.com/items?itemName=VKrishna04.cspell-sync">Marketplace</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/Save-Sync"><b>Save-Sync</b></a></td><td>Game-style save points for code, for when git is overkill</td><td><a href="https://save-sync.vkrishna04.me">Website</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/ViewFlare"><b>ViewFlare</b></a></td><td>View counter and SVG badges on Cloudflare Workers; it serves the view count at the top of this page</td><td><a href="https://counter.vkrishna04.me">Live</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/SignLanguageDetector"><b>SignLanguageDetector</b></a></td><td>Webcam sign language detection with MediaPipe and in-browser inference</td><td><a href="https://sign.vkrishna04.me">Demo</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/portfolio-creator"><b>portfolio-creator</b></a></td><td>Fill in a form, get a portfolio like vkrishna04.me</td><td><a href="https://life-experimentalist.github.io/portfolio-creator/">Try it</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/Youtube-Keystrokes-Blocker"><b>Youtube-Keystrokes-Blocker</b></a></td><td>Userscript to block the YouTube hotkeys you don't want</td><td><a href="https://yt-hotkeys.vkrishna04.me">Website</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/ToxicGuard_AI"><b>ToxicGuard_AI</b></a></td><td>Extension that detects and censors toxic language with TensorFlow.js</td><td><a href="https://toxic.vkrishna04.me">Website</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/Eldritchify"><b>Eldritchify</b></a></td><td>Cosmic horror Zalgo text generator and cleaner</td><td><a href="https://eldritchify.vkrishna04.me">Try it</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/parley"><b>parley</b></a></td><td>Speak an invoice, send it with PayPal, approve AI-written late payment reminders</td><td><a href="https://parley.vkrishna04.me">Website</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/eVidya"><b>eVidya</b></a></td><td>Tech learning platform with video lessons, quizzes and progress tracking</td><td><a href="https://evidya.vkrishna04.me">Website</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/ActionsCounter"><b>ActionsCounter</b></a></td><td>Earlier counter built on GitHub Actions, replaced by ViewFlare</td><td><a href="https://life-experimentalist.github.io/ActionsCounter/">Website</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/CounterAPI"><b>CounterAPI</b></a></td><td>Self-hostable ping counter with FastAPI and Postgres</td><td><a href="https://life-experimentalist.github.io/CounterAPI/">Website</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/BreachCheck"><b>BreachCheck</b></a></td><td>Check whether an email or password has appeared in known breaches</td><td><a href="https://breachcheck-sagittarius.streamlit.app/">Demo</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/ParkMeter"><b>ParkMeter</b></a></td><td>Parking ticket management with payments and history</td><td><a href="https://life-experimentalist.github.io/ParkMeter/">Website</a></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/CareReach"><b>CareReach</b></a></td><td>Telemedicine demo: symptom checker, hospital finder and booking</td><td></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/EchoSight"><b>EchoSight</b></a></td><td>Contact-center call QA with auditable rule-based moment detection</td><td></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/HiveXplore"><b>HiveXplore</b></a></td><td>Beginner-friendly gateway to social media on the Hive blockchain</td><td></td></tr>
+<tr><td><a href="https://github.com/Life-Experimentalist/Facial-Emotion-Detector"><b>Facial-Emotion-Detector</b></a></td><td>Real-time emotion classification from MediaPipe face landmarks</td><td></td></tr>
+<tr><td><a href="https://vkrishna04.me/projects/pulseward-hms"><b>PulseWard-HMS</b></a></td><td>Hospital management platform (proprietary, closed source)</td><td></td></tr>
 </table>
 
-</details>
+<h2 align="center">🛠️ What we build with</h2>
 
----
+<p align="center">
+<img src="https://skillicons.dev/icons?i=rust,go,py,ts,js,react,nextjs,fastapi,postgres,redis,docker,cloudflare&perline=12" alt="rust, go, py, ts, js, react, nextjs, fastapi, postgres, redis, docker, cloudflare"/>
+</p>
 
-<h2 align="center">🤝 How to Contribute</h2>
+<h2 align="center">🤝 Contribute</h2>
 
-<div align="center">
-  <table width="100%">
-    <tr>
-      <td align="center" width="33%">
-        <h3>🍴 Fork & Pull</h3>
-        <p>Fork any repo, branch off, make your updates, and open a Pull Request. We review and merge active contributions!</p>
-      </td>
-      <td align="center" width="33%">
-        <h3>🐛 Report Issues</h3>
-        <p>Find bugs or have ideas? Open an issue on the relevant repository and detail your findings or feature concepts.</p>
-      </td>
-      <td align="center" width="33%">
-        <h3>💡 Share Ideas</h3>
-        <p>Start a discussion thread on the organization page, collaborate on new experiments, or learn alongside our community.</p>
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">Bug reports, ideas and pull requests are welcome. Open an issue on the repository you are using.</p>
 
----
+<p align="center">
+<a href="https://linkedin.com/in/vkrishna04"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:me@vkrishna04.me"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/VKrishna04"><img src="https://img.shields.io/badge/Founder_GitHub-121011?style=for-the-badge&logo=github&logoColor=white" alt="Founder GitHub"/></a>
+</p>
 
-<h2 align="center">📊 Organization Stats</h2>
-
-<div align="center">
-  <table align="center">
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/Total_Repositories-30+-blue?style=for-the-badge&logo=github" alt="Total Repos"/></td>
-      <td align="center"><img src="https://img.shields.io/badge/Languages-10+-green?style=for-the-badge&logo=code" alt="Languages"/></td>
-      <td align="center"><img src="https://img.shields.io/badge/Status-Active-orange?style=for-the-badge&logo=rocket" alt="Status"/></td>
-    </tr>
-  </table>
-  <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vkrishna04&theme=radical" alt="Repos per Language" />
-</div>
-
----
-
-<div align="center">
-  <sub>Built with ❤️ by <a href="https://github.com/VKrishna04">Krishna GSVV</a> • <a href="https://github.com/Life-Experimentalist">Life Experimentalist</a></sub>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:a855f7,100:f472b6&height=120&section=footer" width="100%" alt=""/>
