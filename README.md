@@ -21,7 +21,7 @@
 </tr>
 </table>
 
-I finished my B.Tech in Computer Science at Amrita Vishwa Vidyapeetham, Bengaluru, in July 2026, and joined Fission Labs in Hyderabad as a Software Intern (July to December 2026). I build tools I want to use myself, publish them under [Life Experimentalist](https://github.com/Life-Experimentalist), and keep a [portfolio](https://vkrishna04.me) with a page for each.
+I finished my B.Tech in Computer Science at Amrita Vishwa Vidyapeetham, Amaravati, in July 2026, and joined Fission Labs in Hyderabad as a Software Intern (July to December 2026). I build tools I want to use myself, publish them under [Life Experimentalist](https://github.com/Life-Experimentalist), and keep a [portfolio](https://vkrishna04.me) with a page for each.
 
 <h2 align="center">🚀 Featured projects</h2>
 
